@@ -1,0 +1,4 @@
+node_modules/
+device_tokens.json
+notify.log
+.env
